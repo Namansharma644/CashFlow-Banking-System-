@@ -1,7 +1,7 @@
 const User = require("../model/user.model");
 const jwt = require("jsonwebtoken");
 const emailService=require("../services/email.service");
-const tokenBlackListModel = require("../model/BlackList.model");
+const tokenBlackListModel = require("../model/blackList.model");
 
 
 const userRegisterController = async (req, res) => {

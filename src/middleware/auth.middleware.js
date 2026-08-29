@@ -1,6 +1,6 @@
 const User = require("../model/user.model");
 const jwt = require("jsonwebtoken");
-const tokenBlackListModel = require("../model/BlackList.model");
+const tokenBlackListModel = require("../model/blackList.model");
 
 const authMiddleware=async (req,res,next)=>{
     const token=req.cookies.token || req.headers.autherization?.split(" ")[1];
